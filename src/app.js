@@ -1,6 +1,6 @@
 // Simple greeting application
 function greet(name) {
-  return `Hello, ${name}!`;
+  return `Hey, ${name}!`;
 }
 
 console.log(greet('DevOps'));
